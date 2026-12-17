@@ -5,7 +5,7 @@ int main() {
     float percentage;
 
     printf("enter your name : \n");
-    scanf("%c",&name);
+    scanf("%s",&name);
 
     printf("enter your roll_no : \n");
     scanf("%d",&roll_no);
